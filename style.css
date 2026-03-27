@@ -1,0 +1,81 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+}
+body{
+    background: url(./images/horizon.jpg) no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content{
+    background-color: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 5px;
+    display:flex;
+    margin-bottom: 10px;
+}
+.input-task{
+    flex: 4;
+    padding: 5px;
+    font-size: 1.2rem;
+    margin-right: 5px;
+}
+.add-btn{
+    flex:1;
+    padding:5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: green;
+    border: solid green 1px;
+    border-radius: 5px;
+}
+.add-btn:hover{
+    background-color: green;
+    color: white;
+}
+
+/*styling the task content section*/
+
+.task{
+    background: white;
+    border-radius: 5px;
+    display: flex;
+    padding:10px;
+    margin-bottom:10px;
+}
+.task li{
+    flex: 4;
+    font-size:1.5rem;
+    list-style-type: none;
+    padding:5px;
+}
+.task button{
+    font-size:1.5rem;
+    width:50px;
+}
+.check-btn{
+    color: orange;
+    border: solid orange 1px;
+    margin-right: 10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+.delete-btn{
+    color: red;
+    border: solid red 1px;
+    margin-right: 10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+.check-btn:hover{
+    color:white;
+    background-color: orange;
+}
+.delete-btn:hover{
+    color:white;
+    background-color: red;
+}
